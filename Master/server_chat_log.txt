@@ -1,2 +1,2 @@
-[00:01:12]: [Join Announcement] 戏中人
-[00:01:32]: [Leave Announcement] 戏中人
+[00:01:13]: [Join Announcement] 戏中人
+[00:01:34]: [Leave Announcement] 戏中人
