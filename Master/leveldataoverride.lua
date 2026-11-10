@@ -1,12 +1,5 @@
 return {
-  custom_settings_desc="",
-  custom_settings_id="CUSTOM_世界长期档",
-  custom_settings_name="世界长期档",
-  custom_worldgen_desc="",
-  custom_worldgen_id="CUSTOM_世界长期档",
-  custom_worldgen_name="世界长期档",
-  desc="永不结束的饥荒沙盒模式。\
-永远可以在绚丽之门复活。",
+  desc="长期档",
   hideminimap=false,
   id="ENDLESS",
   location="forest",
